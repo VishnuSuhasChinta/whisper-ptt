@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# Model cache (downloaded on first run)
+whisper_cache/
+
+# Personal knowledge base content — add your own examples, don't commit mine
+whisper_ptt/knowledge_base/*.txt
+
+# Config with personal hotkeys / local paths (keep config.yaml as template)
+# whisper_ptt/config.yaml  # intentionally tracked as a template
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code metadata
+.claude/

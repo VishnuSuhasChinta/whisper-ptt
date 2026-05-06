@@ -1,0 +1,29 @@
+hotkey: "alt+w"
+
+model:
+  size: "small"
+  device: "cuda"
+  compute_type: "float16"
+  language: "en"
+
+audio:
+  samplerate: 16000
+  channels: 1
+  max_duration_seconds: 60
+
+injection:
+  method: "clipboard"
+  clipboard_restore_delay_ms: 50
+
+startup:
+  add_to_windows_startup: false
+
+agent:
+  enabled: true
+  ollama_url: "http://localhost:11434"
+  model: "qwen3:8b"
+  agent_hotkey: "ctrl+alt+e"
+  knowledge_base_dir: "knowledge_base"
+  ollama_timeout_seconds: 15
+
+log_level: "INFO"
